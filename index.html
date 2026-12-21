@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agronomi — Ilmu Budidaya Pertanian Modern</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigasi -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#beranda" class="brand">
+        <span class="brand-icon">🌱</span>
+        <span class="brand-text">Agronomi<strong>.id</strong></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#ruang-lingkup">Ruang Lingkup</a>
+        <a href="#inovasi">Inovasi Modern</a>
+        <a href="#kalkulator">Kalkulator Benih</a>
+        <a href="#kontak" class="btn-nav">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="beranda">
+    <div class="container hero-content">
+      <span class="badge">Ilmu Budidaya &amp; Produksi Tanaman</span>
+      <h1>Mengoptimalkan Produktivitas Lahan Secara Berkelanjutan</h1>
+      <p>
+        Agronomi memadukan ilmu tanah, fisiologi tanaman, klimatologi, dan teknologi modern
+        untuk menghasilkan pangan berkualitas tinggi sekaligus menjaga keseimbangan ekosistem.
+      </p>
+      <div class="hero-actions">
+        <a href="#kalkulator" class="btn btn-primary">Hitung Populasi &amp; Benih</a>
+        <a href="#ruang-lingkup" class="btn btn-outline">Jelajahi Materi</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ruang Lingkup Agronomi -->
+  <section class="section" id="ruang-lingkup">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ruang Lingkup Agronomi</h2>
+        <p>Empat pilar utama yang menjadi dasar pengelolaan tanaman di lapangan.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon">🌍</div>
+          <h3>Ilmu &amp; Konservasi Tanah</h3>
+          <p>
+            Pengelolaan kesuburan tanah, struktur, pH, serta pencegahan erosi melalui
+            pemupukan berimbang dan penambahan bahan organik.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🌾</div>
+          <h3>Fisiologi &amp; Genetika Tanaman</h3>
+          <p>
+            Pemahaman proses fotosintesis, penyerapan hara, hingga pemuliaan varietas unggul
+            yang tahan hama, penyakit, dan cekaman iklim.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon">💧</div>
+          <h3>Irigasi &amp; Klimatologi</h3>
+          <p>
+            Penyesuaian pola tanam dengan musim, curah hujan, suhu, serta penerapan
+            irigasi presisi agar penggunaan air lebih efisien.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Pengendalian Hama Terpadu</h3>
+          <p>
+            Strategi perlindungan tanaman yang memadukan cara mekanis, biologis, kultur teknis,
+            dan penggunaan pestisida secara bijaksana.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inovasi Modern -->
+  <section class="section section-alt" id="inovasi">
+    <div class="container">
+      <div class="section-header">
+        <h2>Inovasi Agronomi Modern</h2>
+        <p>Transformasi pertanian menuju sistem yang lebih presisi dan adaptif.</p>
+      </div>
+      <div class="innovation-grid">
+        <div class="innovation-card">
+          <span class="tag">Smart Farming</span>
+          <h3>Pertanian Presisi &amp; Sensor IoT</h3>
+          <p>
+            Pemantauan kelembapan tanah, suhu udara, dan nutrisi secara real-time untuk
+            membantu pengambilan keputusan pemupukan dan penyiraman yang tepat sasaran.
+          </p>
+        </div>
+        <div class="innovation-card">
+          <span class="tag">Bioteknologi</span>
+          <h3>Varietas Hibrida Tahan Penyakit</h3>
+          <p>
+            Pemanfaatan penanda molekuler dan pemetaan genetik untuk merakit benih unggul
+            dengan potensi hasil tinggi dan ketahanan terhadap perubahan iklim.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kalkulator Populasi & Kebutuhan Benih -->
+  <section class="section" id="kalkulator">
+    <div class="container">
+      <div class="section-header">
+        <h2>Kalkulator Populasi Tanaman &amp; Benih</h2>
+        <p>Hitung estimasi jumlah tanaman dan kebutuhan benih berdasarkan luas lahan dan jarak tanam.</p>
+      </div>
+
+      <div class="calculator-wrapper">
+        <div class="calc-form">
+          <div class="preset-group">
+            <label>Preset Komoditas:</label>
+            <div class="preset-buttons">
+              <button type="button" class="preset-btn active" data-row="25" data-plant="25" data-seed="1">Padi (25×25 cm)</button>
+              <button type="button" class="preset-btn" data-row="75" data-plant="25" data-seed="1">Jagung (75×25 cm)</button>
+              <button type="button" class="preset-btn" data-row="40" data-plant="20" data-seed="2">Kedelai (40×20 cm)</button>
+              <button type="button" class="preset-btn" data-row="60" data-plant="50" data-seed="1">Cabai (60×50 cm)</button>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="luasLahan">Luas Lahan (m²)</label>
+              <input type="number" id="luasLahan" value="1000" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="jarakBaris">Jarak Antar Baris (cm)</label>
+              <input type="number" id="jarakBaris" value="25" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="jarakTanam">Jarak Dalam Baris (cm)</label>
+              <input type="number" id="jarakTanam" value="25" min="1" />
+            </div>
+            <div class="form-group">
+              <label for="benihPerLubang">Benih per Lubang</label>
+              <input type="number" id="benihPerLubang" value="1" min="1" />
+            </div>
+          </div>
+          <button type="button" id="hitungBtn" class="btn btn-primary full-width">Hitung Estimasi</button>
+        </div>
+
+        <div class="calc-result">
+          <h3>Hasil Estimasi</h3>
+          <div class="result-item">
+            <span>Estimasi Populasi (Lubang Tanam)</span>
+            <strong id="hasilPopulasi">16.000</strong>
+          </div>
+          <div class="result-item">
+            <span>Total Kebutuhan Benih</span>
+            <strong id="hasilBenih">16.000 butir</strong>
+          </div>
+          <div class="result-item">
+            <span>Cadangan Sulam (10%)</span>
+            <strong id="hasilSulam">1.600 butir</strong>
+          </div>
+          <p class="calc-note">
+            *Rumus: Luas Lahan (m²) ÷ (Jarak Baris (m) × Jarak Tanam (m)). Hasil merupakan estimasi awal tanpa mengurangi luas pematang/saluran air.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="kontak">
+    <div class="container footer-content">
+      <div>
+        <h3>Agronomi.id</h3>
+        <p>Portal edukasi ringkas mengenai ilmu budidaya pertanian dan teknologi produksi tanaman modern.</p>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Agronomi.id — Dibuat untuk pembelajaran.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
